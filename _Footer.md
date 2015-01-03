@@ -15,3 +15,6 @@ For now, we doesn't support GDI/IMAGE.
 
 UI Control query attribut:
 Name/Title/Automationid/Classname/Class Iaccessiblevalue/IaccessiblechildId/Controltype/Processid/Acceleratorkey
+
+
+![User Script Editor](https://github.com/ssmail/UIGO/blob/master/WIKI/Window.png)
